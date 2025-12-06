@@ -1,0 +1,7 @@
+{
+  "name": "Suolingo TR",
+  "description": "Türkçe konuşanlar için yapay zeka destekli İngilizce öğrenme uygulaması. AI Avatar, sesli konuşma ve dinamik dersler içerir.",
+  "requestFramePermissions": [
+    "microphone"
+  ]
+}
